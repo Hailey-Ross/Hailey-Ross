@@ -12,7 +12,7 @@
 <a href="https://github.com/Hailey-Ross/rusty-trucks/releases"><img alt="Build Badge" src="https://github.com/Hailey-Ross/rusty-trucks/actions/workflows/rusty-trucks-win.yml/badge.svg"></a> <a href="https://github.com/Hailey-Ross/rusty-trucks/releases"><img alt="Build Badge" src="https://github.com/Hailey-Ross/rusty-trucks/actions/workflows/rusty-trucks-linux.yml/badge.svg"></a> <a href="https://github.com/Hailey-Ross/rusty-trucks/releases"><img alt="Build Badge" src="https://github.com/Hailey-Ross/rusty-trucks/actions/workflows/rusty-trucks-macos.yml/badge.svg"></a>
 </p>
 <p align="center">
-<a href="https://vi.hails.app"><img src="https://vi.hails.app/porttracker-badge.png" alt="PortTracker" width="180"></a>
+<a href="https://vi.hails.app"><img src="https://vi.hails.app/porttracker-badge.png" alt="PortTracker" width="140"></a>
 </p>
 <p align="center">
 <a href="https://github.com/Hailey-Ross/hails.Kitten-Assistant"><img src="assets/kitten-greeting.webp" alt="A kitten at a little computer waving hello: Hi, welcome to my GitHub!" /></a>
