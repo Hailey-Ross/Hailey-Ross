@@ -1,4 +1,4 @@
-<img src="https://assets.hails.cc/i/hailey-sting.gif" alt="hailey-ross-sting" />
+<img src="https://assets.hails.cc/i/hailey-sting.gif" alt="hailey-ross-sting">
 <p align ="center"><a href="https://links.hails.cc/"><img src="http://assets.hails.cc/i/dev-sphere96x96.png" alt="Dev-Sphere" style="width:20px;height:20px;"/></a> 
 <a href="https://hails.cc"><img alt="Website" src="https://img.shields.io/website?url=https%3A%2F%2Fhails.cc&style=plastic&label=Hails.cc"></a> 
 <a href="https://hails.live"><img alt="Website" src="https://img.shields.io/website?url=https%3A%2F%2Fhails.live&style=plastic&label=Hails.live"></a>
@@ -11,9 +11,9 @@
 <p align="center">
 <a href="https://github.com/Hailey-Ross/rusty-trucks/releases"><img alt="Build Badge" src="https://github.com/Hailey-Ross/rusty-trucks/actions/workflows/rusty-trucks-win.yml/badge.svg"></a> <a href="https://github.com/Hailey-Ross/rusty-trucks/releases"><img alt="Build Badge" src="https://github.com/Hailey-Ross/rusty-trucks/actions/workflows/rusty-trucks-linux.yml/badge.svg"></a> <a href="https://github.com/Hailey-Ross/rusty-trucks/releases"><img alt="Build Badge" src="https://github.com/Hailey-Ross/rusty-trucks/actions/workflows/rusty-trucks-macos.yml/badge.svg"></a>
 </p>
-<!--<p align="center">
-<img src="https://github-profile-trophy.vercel.app/?username=Hailey-Ross&no-bg=true"/>
-</p>-->
+<p align="center">
+<a href="https://vi.hails.app"><img src="https://vi.hails.app/porttracker-badge.png" alt="PortTracker" width="180"></a>
+</p>
 <p align="center">
 <a href="https://github.com/Hailey-Ross/hails.Kitten-Assistant"><img src="assets/kitten-greeting.webp" alt="A kitten at a little computer waving hello: Hi, welcome to my GitHub!" /></a>
 </p>
